@@ -19,4 +19,11 @@ where `x` is your CPU clock frequency and `y` is the DRAM clock frequency.
 
 Note that some users report `clkfreq` will be restored back to default values overnight. Hence, the cosmetic surgery in `/jffs/script/init-start` is short-lived. You might skip it altogether. Simply change `/jffs/services-stop`.
 
+To confirm your router is indeed overclocked, type 
+```
+cat /proc/cpuinfo
+```
+
+The BogoMIPS value is roughly two times the CPU clock frequency in MHz.
+
 This is a temporary workaround. Hopefully someone with more brain can figure out a better solution.
