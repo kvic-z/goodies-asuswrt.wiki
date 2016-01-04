@@ -85,7 +85,7 @@ Check the "server" entries in /jffs/etc/ntp.conf. You may want to replace those 
 
 You may want to install gpsd from Entware-ng, and get ntpd_SHM.tar.gz from [kvic-z/goodies-asuswrt](https://github.com/kvic-z/goodies-asuswrt). This tarball contains a version of ntpd which has SHM driver compiled in. Note that this binary is for ARM only at the moment.
 
-For more detail on how to get GPS work, go to this [post](http://www.snbforums.com/threads/ntp-daemon-for-asuswrt-merlin.28041/page-3#post-227726).
+For more detail on how to get GPS work, go to this [post](http://www.snbforums.com/threads/ntp-daemon-for-asuswrt-merlin.28041/page-3#post-228276).
 
 ### Uninstall
 * unstall rddtool and wget through Entware
