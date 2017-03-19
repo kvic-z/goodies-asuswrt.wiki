@@ -93,7 +93,7 @@ For more detail on how to get GPS work, go to this [post](http://www.snbforums.c
 * `rm /jffs/bin/ntpd`
 * `rm /jffs/bin/ntpq`
 * `rm /jffs/bin/ntpstats.sh`
-* `rm jffs/etc/ntp.conf`
+* `rm /jffs/etc/ntp.conf`
 * `rm /jffs/configs/fstab`
 * `rm /opt/etc/init.d/S77ntpd-custom`
 * `rm /opt/var/spool/ntp/Tools_NtpdStats.asp`
