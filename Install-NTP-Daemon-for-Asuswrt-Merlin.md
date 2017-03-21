@@ -2,10 +2,10 @@
 
 ### Package
 
-* ntpd_stats-arm-R2.tar.gz (for **arm**)
+* ntpd_stats-arm-R3-1.tar.gz (for **arm**)
 * ntpd_stats-mips-R2.tar.gz (for **mips**)
 
-This package provides a NTP Daemon (ntp-4.2.8p4) for Asuswrt/Merlin firmwares. Both ARM and MIPS based routers are supported (by installing the correct package). The package tries hard to be firmware version agnostic. Seems that's the case finally.
+This package provides a NTP Daemon (ntp-4.2.8p4 for mips and ntpd-4.2.8p9-win for arm) for Asuswrt/Merlin firmwares. Both ARM and MIPS based routers are supported (by installing the correct package). The package tries hard to be firmware version agnostic. Seems that's the case finally.
 
 ### Pre-requisite
 
