@@ -25,7 +25,7 @@ We need rrdtool for graphing. wget is for retrieving the tarball from github.
 
 **Step 3:** Retrieve and install the package 
 
-**NOTE** We want to install `ntpd_stats-arm-R2.tar.gz` for ARM routers or `ntpd_stats-mips-R2.tar.gz` for MIPS routers.
+**NOTE** We want to install `ntpd_stats-arm-R3-1.tar.gz` for ARM routers or `ntpd_stats-mips-R2.tar.gz` for MIPS routers.
 
 **WARNING:** the tarball has the following content. If you notice a conflict with your setup, make a backup of  existing files first. Then do a merge after Step 3 and before proceed to Step 4.
 ```
@@ -40,7 +40,7 @@ We need rrdtool for graphing. wget is for retrieving the tarball from github.
 ```
 Once safe to proceed, run the following if you have a **ARM router**
 
-* `wget --no-check-certificate -O - https://github.com/kvic-z/goodies-asuswrt/blob/master/ntpd_stats-arm-R2.tar.gz?raw=true | tar -C / -xzf -`
+* `wget --no-check-certificate -O - https://github.com/kvic-z/goodies-asuswrt/blob/master/ntpd_stats-arm-R3-1.tar.gz?raw=true | tar -C / -xzf -`
 
 _**OR**_ run the following if you have a **MIPS router**
 
