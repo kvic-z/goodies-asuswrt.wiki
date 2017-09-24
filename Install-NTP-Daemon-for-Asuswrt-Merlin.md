@@ -56,10 +56,15 @@ _**OR**_ run the following if you have a **MIPS router**
 
 Stop and check if any error. Or else proceed to next step.
 
-**Step 5:** Patch files for WebUI and restart httpd
+**Step 5:** (FW version <= 380.67) Patch files for WebUI and restart httpd
 * `cp /opt/var/spool/ntp/Tools_NtpdStats.asp /www`
 * `sed -i 's/Other Settings");/Other Settings", "NTP Daemon");/' /www/state.js`
 * `sed -i 's/therSettings.asp");/therSettings.asp", "Tools_NtpdStats.asp");/' /www/state.js`
+* `service restart_httpd`
+
+**Step 5:** (FW version >= 380.68) Patch files for WebUI and restart httpd
+* `cp /opt/var/spool/ntp/Tools_NtpdStats.asp /www`
+* `sed -i '/"Tools_OtherSettings.asp", tabName: "Other Settings"/a {url: "Tools_NtpdStats.asp", tabName: "NTP Daemon"},' /www/require/modules/menuTree.js`
 * `service restart_httpd`
 
 Stop and check if any error. If things go well, you shall see NTP Daemon on WebUI > Tools page.
